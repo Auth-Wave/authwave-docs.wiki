@@ -62,7 +62,7 @@ const passwordLogin = async () => {
 };
 ```
 
-#### 2.2 (a) `initiateOtpLogin`
+#### 2.2 (a) `otpLogin.init`
 
 ```typescript
 const initiateOtpLogin = async () => {
@@ -75,7 +75,7 @@ const initiateOtpLogin = async () => {
 };
 ```
 
-#### 2.2 (b) `completeOtpLogin`
+#### 2.2 (b) `otpLogin.complete`
 
 ```typescript
 const completeOtpLogin = async () => {
@@ -91,7 +91,7 @@ const completeOtpLogin = async () => {
 };
 ```
 
-#### 2.3 (a) `initiateMagicUrlLogin`
+#### 2.3 (a) `magicURLLogin.init`
 
 ```typescript
 const initiateMagicUrlLogin = async () => {
@@ -107,7 +107,7 @@ const initiateMagicUrlLogin = async () => {
 };
 ```
 
-#### 2.3 (b) `completeMagicUrlLogin`
+#### 2.3 (b) `magicURLLogin.complete`
 
 ```typescript
 const completeMagicUrlLogin = async () => {
