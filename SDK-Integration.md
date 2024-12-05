@@ -1,6 +1,6 @@
 ## User Account Management
 
-- **Create Account**: Register a new user.
+### **Create Account**: Register a new user.
 
     ```typescript
     const createAccount = async () => {
@@ -13,7 +13,7 @@
     };
     ```
 
-- **Delete Account**: Delete the current user's account.
+### **Delete Account**: Delete the current user's account.
 
     ```typescript
     const deleteAccount = async () => {
@@ -26,7 +26,7 @@
     };
     ```
 
-- **Get Current User**: Retrieve the current user's details.
+### **Get Current User**: Retrieve the current user's details.
 
     ```typescript
     const getCurrentUser = async () => {
@@ -41,7 +41,7 @@
 
 ## Authentication
 
-- **Password Login**: Log in using email and password.
+### **Password Login**: Log in using email and password.
 
     ```typescript
     const passwordLogin = async () => {
@@ -54,7 +54,7 @@
     };
     ```
 
-- **OTP Login**: Initiate and complete OTP login.
+### **OTP Login**: Initiate and complete OTP login.
 
     ```typescript
     const initiateOtpLogin = async () => {
@@ -76,7 +76,7 @@
     };
     ```
 
-- **Magic URL Login**: Initiate and complete Magic URL login.
+### **Magic URL Login**: Initiate and complete Magic URL login.
 
     ```typescript
     const initiateMagicUrlLogin = async () => {
@@ -100,7 +100,7 @@
 
 ## Session Management
 
-- **Refresh Access Token**: Refresh the user's access token.
+### **Refresh Access Token**: Refresh the user's access token.
 
     ```typescript
     const refreshAccessToken = async () => {
@@ -113,7 +113,7 @@
     };
     ```
 
-- **Logout**: Log out the current user.
+### **Logout**: Log out the current user.
 
     ```typescript
     const logout = async () => {
@@ -126,7 +126,7 @@
     };
     ```
 
-- **Get All Sessions**: Retrieve all sessions for the current user.
+### **Get All Sessions**: Retrieve all sessions for the current user.
 
     ```typescript
     const getAllSessions = async () => {
@@ -139,7 +139,7 @@
     };
     ```
 
-- **Delete Session by ID**: Delete a specific session by its ID.
+### **Delete Session by ID**: Delete a specific session by its ID.
 
     ```typescript
     const deleteSessionById = async (sessionId: string) => {
@@ -152,7 +152,7 @@
     };
     ```
 
-- **Delete All Sessions**: Delete all sessions for the current user.
+### **Delete All Sessions**: Delete all sessions for the current user.
 
     ```typescript
     const deleteAllSessions = async () => {
@@ -167,7 +167,7 @@
 
 ## Account Verification
 
-- **Initiate Verification**: Send a verification email to the user.
+### **Initiate Verification**: Send a verification email to the user.
 
     ```typescript
     const initiateVerification = async (baseLink: string) => {
@@ -180,7 +180,7 @@
     };
     ```
 
-- **Complete Verification**: Complete the email verification process.
+### **Complete Verification**: Complete the email verification process.
 
     ```typescript
     const completeVerification = async (verificationToken: string) => {
@@ -195,7 +195,7 @@
 
 ## Password Reset
 
-- **Initiate Password Reset**: Send a password reset email to the user.
+### **Initiate Password Reset**: Send a password reset email to the user.
 
     ```typescript
     const initiatePasswordReset = async (baseLink: string) => {
@@ -208,7 +208,7 @@
     };
     ```
 
-- **Complete Password Reset**: Complete the password reset process.
+### **Complete Password Reset**: Complete the password reset process.
 
     ```typescript
     const completePasswordReset = async (resetToken: string, newPassword: string) => {
@@ -223,7 +223,7 @@
 
 ## Security Logs
 
-- **Get All User Logs**: Retrieve all security logs for the current user.
+### **Get All User Logs**: Retrieve all security logs for the current user.
 
     ```typescript
     const getAllUserLogs = async () => {
@@ -236,7 +236,7 @@
     };
     ```
 
-- **Get User Logs by Event Code**: Retrieve logs filtered by event code.
+### **Get User Logs by Event Code**: Retrieve logs filtered by event code.
 
     ```typescript
     const getUserLogsByEventCode = async (eventCode: string) => {
