@@ -1,6 +1,6 @@
 ## 1. User Account Management
 
-#### 1.1 **Create Account**: Register a new user.
+#### 1.1 `createAccount`
 
 ```typescript
 const createAccount = async () => {
@@ -17,7 +17,7 @@ const createAccount = async () => {
 };
 ```
 
-#### 1.2 **Delete Account**: Delete the current user's account.
+#### 1.2 `deleteAccount`
 
 ```typescript
 const deleteAccount = async () => {
@@ -30,7 +30,7 @@ const deleteAccount = async () => {
 };
 ```
 
-#### 1.3 **Get Current User**: Retrieve the current user's details.
+#### 1.3 `getCurrentUser`
 
 ```typescript
 const getCurrentUser = async () => {
@@ -45,7 +45,7 @@ const getCurrentUser = async () => {
 
 ## 2. Authentication
 
-#### 2.1 **Password Login**: Log in using email and password.
+#### 2.1 `passwordLogin`
 
 ```typescript
 const passwordLogin = async () => {
@@ -62,7 +62,7 @@ const passwordLogin = async () => {
 };
 ```
 
-#### 2.2 **OTP Login**: Initiate and complete OTP login.
+#### 2.2 (a) `initiateOtpLogin`
 
 ```typescript
 const initiateOtpLogin = async () => {
@@ -73,7 +73,11 @@ const initiateOtpLogin = async () => {
     console.error(error);
   }
 };
+```
 
+#### 2.2 (b) `completeOtpLogin`
+
+```typescript
 const completeOtpLogin = async () => {
   try {
     const response = await authService.otpLogin.complete(
@@ -87,7 +91,7 @@ const completeOtpLogin = async () => {
 };
 ```
 
-#### 2.3 **Magic URL Login**: Initiate and complete Magic URL login.
+#### 2.3 (a) `initiateMagicUrlLogin`
 
 ```typescript
 const initiateMagicUrlLogin = async () => {
@@ -101,7 +105,11 @@ const initiateMagicUrlLogin = async () => {
     console.error(error);
   }
 };
+```
 
+#### 2.3 (b) `completeMagicUrlLogin`
+
+```typescript
 const completeMagicUrlLogin = async () => {
   try {
     const response = await authService.magicURLLogin.complete(
@@ -117,7 +125,7 @@ const completeMagicUrlLogin = async () => {
 
 ## 3. Session Management
 
-#### 3.1 **Refresh Access Token**: Refresh the user's access token.
+#### 3.1 `refreshAccessToken`
 
 ```typescript
 const refreshAccessToken = async () => {
@@ -130,7 +138,7 @@ const refreshAccessToken = async () => {
 };
 ```
 
-#### 3.2 **Logout**: Log out the current user.
+#### 3.2 `logout`
 
 ```typescript
 const logout = async () => {
@@ -143,7 +151,7 @@ const logout = async () => {
 };
 ```
 
-#### 3.3 **Get All Sessions**: Retrieve all sessions for the current user.
+#### 3.3 `getAllSessions`
 
 ```typescript
 const getAllSessions = async () => {
@@ -156,7 +164,7 @@ const getAllSessions = async () => {
 };
 ```
 
-#### 3.4 **Delete Session by ID**: Delete a specific session by its ID.
+#### 3.4 `deleteSessionById`
 
 ```typescript
 const deleteSessionById = async (sessionId: string) => {
@@ -169,7 +177,7 @@ const deleteSessionById = async (sessionId: string) => {
 };
 ```
 
-#### 3.5 **Delete All Sessions**: Delete all sessions for the current user.
+#### 3.5 `deleteAllSessions`
 
 ```typescript
 const deleteAllSessions = async () => {
@@ -184,7 +192,7 @@ const deleteAllSessions = async () => {
 
 ## 4. Account Verification
 
-#### 4.1 **Initiate Verification**: Send a verification email to the user.
+#### 4.1 `initiateVerification`
 
 ```typescript
 const initiateVerification = async (baseLink: string) => {
@@ -197,7 +205,7 @@ const initiateVerification = async (baseLink: string) => {
 };
 ```
 
-#### 4.2 **Complete Verification**: Complete the email verification process.
+#### 4.2 `completeVerification`
 
 ```typescript
 const completeVerification = async (verificationToken: string) => {
@@ -214,7 +222,7 @@ const completeVerification = async (verificationToken: string) => {
 
 ## 5. Password Reset
 
-#### 5.1 **Initiate Password Reset**: Send a password reset email to the user.
+#### 5.1 `initiatePasswordReset`
 
 ```typescript
 const initiatePasswordReset = async (baseLink: string) => {
@@ -227,7 +235,7 @@ const initiatePasswordReset = async (baseLink: string) => {
 };
 ```
 
-#### 5.2 **Complete Password Reset**: Complete the password reset process.
+#### 5.2 `completePasswordReset`
 
 ```typescript
 const completePasswordReset = async (
@@ -248,7 +256,7 @@ const completePasswordReset = async (
 
 ## 6. Security Logs
 
-#### 6.1 **Get All User Logs**: Retrieve all security logs for the current user.
+#### 6.1 `getAllUserLogs`
 
 ```typescript
 const getAllUserLogs = async () => {
@@ -261,7 +269,7 @@ const getAllUserLogs = async () => {
 };
 ```
 
-#### 6.2 **Get User Logs by Event Code**: Retrieve logs filtered by event code.
+#### 6.2 `getUserLogsByEventCode`
 
 ```typescript
 const getUserLogsByEventCode = async (eventCode: string) => {
