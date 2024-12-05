@@ -1,5 +1,3 @@
-# AuthWave SDK Integration Guide
-
 ## Installation
 
 Install the AuthWave SDK using npm:
