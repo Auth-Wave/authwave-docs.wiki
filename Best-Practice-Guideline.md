@@ -1,5 +1,3 @@
-# Best Practice Guideline
-
 Here is the recommended modular approach to set up Auth Wave authentication methods in your application via an abstraction layer.
 
 1. Create a new file named `authService.ts` in your project directory.
