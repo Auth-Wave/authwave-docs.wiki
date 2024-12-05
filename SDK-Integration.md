@@ -3,6 +3,7 @@
 ### 1.1 **Create Account**: Register a new user.
 
     ```typescript
+
     const createAccount = async () => {
       try {
         const response = await authService.createAccount('username', 'email@example.com', 'password');
