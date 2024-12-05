@@ -1,3 +1,14 @@
+## Admin Account on Developer Console
+1. Head over to the [Auth Wave Developer Console](https://authwave.com/console), create your admin account and start a new project. After successful project creation, copy the Project-ID and Project-Key from the project page.
+
+2. Create a `.env` file in the root directory of your project and paste the project credentials
+```typescript
+// .env file
+AUTHWAVE_PROJECT_ID = "<your-project-id>"
+AUTHWAVE_PROJECT_KEY = "<your-project-key>"
+```
+   >**NOTE**: For security reasons, it is highly recommended to store your project ID and project key in environment variables. Avoid hardcoding these values directly in your code. Additionally, make sure to change your Project-Key frequently to enhance security.
+
 ## Installation
 
 Install the AuthWave SDK using npm:
@@ -6,7 +17,9 @@ Install the AuthWave SDK using npm:
 npm install authwave-sdk
 ```
 
-## Setup in a React Application (A modular approach)
+## Usage in a React project
+
+Here is a modular and recommended approach to set up authentication methods in your application.
 
 1. Create a new file named `authService.ts` in your project directory.
 
@@ -21,7 +34,6 @@ npm install authwave-sdk
 
    export default authService;
    ```
-   >**Note**: For security reasons, it is highly recommended to store your project ID and project key in environment variables. Avoid hardcoding these values directly in your code. Additionally, make sure to change your project key frequently to enhance security.
 
 2. Example usage of the `authService` object in a React component:
 
