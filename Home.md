@@ -1,5 +1,3 @@
-# AuthWave Documentation
-
 Welcome to the AuthWave documentation. Here you will find all the necessary information to get started and make the most out of AuthWave.
 
 ## Table of Contents
