@@ -4,6 +4,7 @@
 2. Create a `.env` file in the root directory of your project and paste the project credentials
 ```typescript
 // .env file
+
 AUTHWAVE_PROJECT_ID = "<your-project-id>"
 AUTHWAVE_PROJECT_KEY = "<your-project-key>"
 ```
@@ -25,6 +26,7 @@ Here is a modular and recommended approach to set up authentication methods in y
 
    ```typescript
    // authService.ts
+
    import { AuthService } from "authwave-sdk";
 
    const authService = new AuthService(
@@ -39,6 +41,7 @@ Here is a modular and recommended approach to set up authentication methods in y
 
    ```typescript
    // SampleComponent.tsx
+
    import React, { useState } from "react";
    import { authService } from "./authService";
 
