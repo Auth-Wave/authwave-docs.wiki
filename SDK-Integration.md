@@ -1,30 +1,4 @@
-## Installation
-
-Install the AuthWave SDK using npm:
-
-```bash
-npm install authwave-sdk
-```
-
-## Setup in a React Application
-
-1. **Import the SDK**: Import the `AuthService` class from the SDK in your React component or service file.
-
-    ```typescript
-    import { AuthService } from 'authwave-sdk';
-    ```
-
-2. **Initialize the AuthService**: Create an instance of `AuthService` with your `projectId` and `projectKey`.
-
-    ```typescript
-    const authService = new AuthService('your-project-id', 'your-project-key');
-    ```
-
-**Note**: For the recommended modular approach to set up Auth Wave authentication methods in your application, read the [Best Practice Guideline](Best-Practice-Guideline).
-
-## Using the SDK Methods
-
-### User Account Management
+## User Account Management
 
 - **Create Account**: Register a new user.
 
@@ -65,7 +39,7 @@ npm install authwave-sdk
     };
     ```
 
-### Authentication
+## Authentication
 
 - **Password Login**: Log in using email and password.
 
@@ -124,7 +98,7 @@ npm install authwave-sdk
     };
     ```
 
-### Session Management
+## Session Management
 
 - **Refresh Access Token**: Refresh the user's access token.
 
@@ -191,7 +165,7 @@ npm install authwave-sdk
     };
     ```
 
-### Account Verification
+## Account Verification
 
 - **Initiate Verification**: Send a verification email to the user.
 
@@ -219,7 +193,7 @@ npm install authwave-sdk
     };
     ```
 
-### Password Reset
+## Password Reset
 
 - **Initiate Password Reset**: Send a password reset email to the user.
 
@@ -247,7 +221,7 @@ npm install authwave-sdk
     };
     ```
 
-### Security Logs
+## Security Logs
 
 - **Get All User Logs**: Retrieve all security logs for the current user.
 
