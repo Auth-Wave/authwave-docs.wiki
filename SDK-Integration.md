@@ -1,6 +1,6 @@
-## User Account Management
+## 1. User Account Management
 
-### **Create Account**: Register a new user.
+### 1.1 **Create Account**: Register a new user.
 
     ```typescript
     const createAccount = async () => {
@@ -13,7 +13,7 @@
     };
     ```
 
-### **Delete Account**: Delete the current user's account.
+### 1.2 **Delete Account**: Delete the current user's account.
 
     ```typescript
     const deleteAccount = async () => {
@@ -26,7 +26,7 @@
     };
     ```
 
-### **Get Current User**: Retrieve the current user's details.
+### 1.3 **Get Current User**: Retrieve the current user's details.
 
     ```typescript
     const getCurrentUser = async () => {
@@ -39,9 +39,9 @@
     };
     ```
 
-## Authentication
+## 2. Authentication
 
-### **Password Login**: Log in using email and password.
+### 2.1 **Password Login**: Log in using email and password.
 
     ```typescript
     const passwordLogin = async () => {
@@ -54,7 +54,7 @@
     };
     ```
 
-### **OTP Login**: Initiate and complete OTP login.
+### 2.2 **OTP Login**: Initiate and complete OTP login.
 
     ```typescript
     const initiateOtpLogin = async () => {
@@ -76,7 +76,7 @@
     };
     ```
 
-### **Magic URL Login**: Initiate and complete Magic URL login.
+### 2.3 **Magic URL Login**: Initiate and complete Magic URL login.
 
     ```typescript
     const initiateMagicUrlLogin = async () => {
@@ -98,9 +98,9 @@
     };
     ```
 
-## Session Management
+## 3. Session Management
 
-### **Refresh Access Token**: Refresh the user's access token.
+### 3.1 **Refresh Access Token**: Refresh the user's access token.
 
     ```typescript
     const refreshAccessToken = async () => {
@@ -113,7 +113,7 @@
     };
     ```
 
-### **Logout**: Log out the current user.
+### 3.2 **Logout**: Log out the current user.
 
     ```typescript
     const logout = async () => {
@@ -126,7 +126,7 @@
     };
     ```
 
-### **Get All Sessions**: Retrieve all sessions for the current user.
+### 3.3 **Get All Sessions**: Retrieve all sessions for the current user.
 
     ```typescript
     const getAllSessions = async () => {
@@ -139,7 +139,7 @@
     };
     ```
 
-### **Delete Session by ID**: Delete a specific session by its ID.
+### 3.4 **Delete Session by ID**: Delete a specific session by its ID.
 
     ```typescript
     const deleteSessionById = async (sessionId: string) => {
@@ -152,7 +152,7 @@
     };
     ```
 
-### **Delete All Sessions**: Delete all sessions for the current user.
+### 3.5 **Delete All Sessions**: Delete all sessions for the current user.
 
     ```typescript
     const deleteAllSessions = async () => {
@@ -165,9 +165,9 @@
     };
     ```
 
-## Account Verification
+## 4. Account Verification
 
-### **Initiate Verification**: Send a verification email to the user.
+### 4.1 **Initiate Verification**: Send a verification email to the user.
 
     ```typescript
     const initiateVerification = async (baseLink: string) => {
@@ -180,7 +180,7 @@
     };
     ```
 
-### **Complete Verification**: Complete the email verification process.
+### 4.2 **Complete Verification**: Complete the email verification process.
 
     ```typescript
     const completeVerification = async (verificationToken: string) => {
@@ -193,9 +193,9 @@
     };
     ```
 
-## Password Reset
+## 5. Password Reset
 
-### **Initiate Password Reset**: Send a password reset email to the user.
+### 5.1 **Initiate Password Reset**: Send a password reset email to the user.
 
     ```typescript
     const initiatePasswordReset = async (baseLink: string) => {
@@ -208,7 +208,7 @@
     };
     ```
 
-### **Complete Password Reset**: Complete the password reset process.
+### 5.2 **Complete Password Reset**: Complete the password reset process.
 
     ```typescript
     const completePasswordReset = async (resetToken: string, newPassword: string) => {
@@ -221,9 +221,9 @@
     };
     ```
 
-## Security Logs
+## 6. Security Logs
 
-### **Get All User Logs**: Retrieve all security logs for the current user.
+### 6.1 **Get All User Logs**: Retrieve all security logs for the current user.
 
     ```typescript
     const getAllUserLogs = async () => {
@@ -236,7 +236,7 @@
     };
     ```
 
-### **Get User Logs by Event Code**: Retrieve logs filtered by event code.
+### 6.2 **Get User Logs by Event Code**: Retrieve logs filtered by event code.
 
     ```typescript
     const getUserLogsByEventCode = async (eventCode: string) => {
