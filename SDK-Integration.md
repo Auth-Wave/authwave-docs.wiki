@@ -2,8 +2,7 @@
 
 ### 1.1 **Create Account**: Register a new user.
 
-    ```typescript
-
+```typescript
     const createAccount = async () => {
       try {
         const response = await authService.createAccount('username', 'email@example.com', 'password');
@@ -12,7 +11,7 @@
         console.error(error);
       }
     };
-    ```
+```
 
 ### 1.2 **Delete Account**: Delete the current user's account.
 
