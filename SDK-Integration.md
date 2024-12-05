@@ -1,6 +1,6 @@
 ## 1. User Account Management
 
-### 1.1 **Create Account**: Register a new user.
+#### 1.1 **Create Account**: Register a new user.
 
 ```typescript
     const createAccount = async () => {
