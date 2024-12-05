@@ -64,7 +64,7 @@ Here is a modular and recommended approach to set up authentication methods in y
          console.error("Error creating account:", error);
        }
      };
-     /* ---------------------------------------------------------------- */
+    /* ---------------------------------------------------------------- */
 
      return (
        <div>
@@ -94,4 +94,4 @@ Here is a modular and recommended approach to set up authentication methods in y
 
    export default SampleComponent;
    ```
-
+>*For detailed information about other SDK methods offered in the AuthService class, head over to [SDK-Integration](SDK-Integration)*
