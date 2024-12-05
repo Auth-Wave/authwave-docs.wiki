@@ -20,7 +20,7 @@ npm install authwave-sdk
     const authService = new AuthService('your-project-id', 'your-project-key');
     ```
 
-**Note**: [Here](./Best-Practice-Guideline.md) is the recommended modular approach to set up Auth Wave authentication methods in your application via an abstraction layer.
+**Note**: For the recommended modular approach to set up Auth Wave authentication methods in your application, read the [Best Practice Guideline](Best-Practice-Guideline).
 
 ## Using the SDK Methods
 
