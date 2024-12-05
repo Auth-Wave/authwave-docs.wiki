@@ -1,4 +1,4 @@
-## Admin Account on Developer Console
+## Admin Account
 1. Head over to the [Auth Wave Developer Console](https://authwave.com/console), create your admin account and start a new project. After successful project creation, copy the Project-ID and Project-Key from the project page.
 
 2. Create a `.env` file in the root directory of your project and paste the project credentials
@@ -50,6 +50,7 @@ Here is a modular and recommended approach to set up authentication methods in y
      const [email, setEmail] = useState("");
      const [password, setPassword] = useState("");
 
+    /* ---------------------------------------------------------------- */
     // Method to create a new user-account
      const handleCreateAccount = async () => {
        try {
@@ -63,6 +64,7 @@ Here is a modular and recommended approach to set up authentication methods in y
          console.error("Error creating account:", error);
        }
      };
+     /* ---------------------------------------------------------------- */
 
      return (
        <div>
