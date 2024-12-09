@@ -48,11 +48,11 @@ const getCurrentUser = async () => {
 ```typescript
 const updateAccount = async () => {
   try {
-    const user = await authService.updateAccount(
+    const response = await authService.updateAccount(
       "username",
       "email@example.com"
     );
-    console.log(user);
+    console.log(response);
   } catch (error) {
     console.error(error);
   }
