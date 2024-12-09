@@ -43,6 +43,22 @@ const getCurrentUser = async () => {
 };
 ```
 
+#### 1.4 `updateAccount`
+
+```typescript
+const updateAccount = async () => {
+  try {
+    const user = await authService.updateAccount(
+      "username",
+      "email@example.com"
+    );
+    console.log(user);
+  } catch (error) {
+    console.error(error);
+  }
+};
+```
+
 ## 2. Authentication
 
 #### 2.1 `passwordLogin`
